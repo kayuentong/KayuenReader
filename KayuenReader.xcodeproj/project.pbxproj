@@ -1,0 +1,342 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C91A5CAD10DF438CA8B27013 /* KayuenReaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D671F2C6FE104CAF8D83F959 /* KayuenReaderApp.swift */; };
+		FADE4BE901934D4FAC68599A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545D98E2E7E24B4A981700B2 /* Models.swift */; };
+		0E944098852F4911A22E05DB /* Database.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318615FD33524F359A8155D5 /* Database.swift */; };
+		37FF81BC5BDB44CFBC3F3286 /* Repositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F30CA65739F42F98AE971E4 /* Repositories.swift */; };
+		06086FB0372746A8A09AFC8B /* BookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32C8E7919134218BE48460B /* BookmarkStore.swift */; };
+		B63908E2900C4CEE83E1EC54 /* LibraryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C15351602EB427F91D87577 /* LibraryScanner.swift */; };
+		4293C71926B64748AFF35B57 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1188F4E33EEC4D1A8DEB36A5 /* AppState.swift */; };
+		6D4A6EA1D6B040E08870ECF2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A3F909420741D991291B10 /* ContentView.swift */; };
+		8BC37B4F431F46A2841FF05D /* LibrarySidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071CBB8B2F6C4A799EA29A83 /* LibrarySidebar.swift */; };
+		3CD2FDF9CDED410A9E4379B5 /* ReaderWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDE6409EA82B4BD6B06F66DF /* ReaderWorkspace.swift */; };
+		9AD047DBEC0F4ACB93B7DD14 /* PDFKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2BDFDE548349299CC13A9E /* PDFKitView.swift */; };
+		0B567860D0814ECFA074B087 /* MindMapPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BA44F5D5E914C35A9AD5A36 /* MindMapPane.swift */; };
+		9B83B88F85C04BF1992DE9C4 /* NoteEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67928C619A0643CF894CF001 /* NoteEditorSheet.swift */; };
+		356708D302E646D68A83CA51 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 786F52452ED44D9A83AAE632 /* Assets.xcassets */; };
+		4D75A7775FF74D63A5DC3D74 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 179B9967D6D242B68CBEB91F /* PDFKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5C46641283DE4968AB93F122 /* KayuenReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KayuenReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D671F2C6FE104CAF8D83F959 /* KayuenReaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KayuenReaderApp.swift; sourceTree = "<group>"; };
+		545D98E2E7E24B4A981700B2 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		318615FD33524F359A8155D5 /* Database.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Database.swift; sourceTree = "<group>"; };
+		7F30CA65739F42F98AE971E4 /* Repositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repositories.swift; sourceTree = "<group>"; };
+		F32C8E7919134218BE48460B /* BookmarkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkStore.swift; sourceTree = "<group>"; };
+		7C15351602EB427F91D87577 /* LibraryScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryScanner.swift; sourceTree = "<group>"; };
+		1188F4E33EEC4D1A8DEB36A5 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B8A3F909420741D991291B10 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		071CBB8B2F6C4A799EA29A83 /* LibrarySidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibrarySidebar.swift; sourceTree = "<group>"; };
+		BDE6409EA82B4BD6B06F66DF /* ReaderWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderWorkspace.swift; sourceTree = "<group>"; };
+		9B2BDFDE548349299CC13A9E /* PDFKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFKitView.swift; sourceTree = "<group>"; };
+		6BA44F5D5E914C35A9AD5A36 /* MindMapPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MindMapPane.swift; sourceTree = "<group>"; };
+		67928C619A0643CF894CF001 /* NoteEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteEditorSheet.swift; sourceTree = "<group>"; };
+		786F52452ED44D9A83AAE632 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2A8C3F9FE40C42E0BC05DABA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1BAF058539D943F38D19DD1B /* KayuenReader.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KayuenReader.entitlements; sourceTree = "<group>"; };
+		179B9967D6D242B68CBEB91F /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8EF16170F4274C3C91C072EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D75A7775FF74D63A5DC3D74 /* PDFKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		75638E225CAC4F01BC559304 = {
+			isa = PBXGroup;
+			children = (
+				191289C6180F4EF2A88B2C3D /* KayuenReader */,
+				19341F56DF79477C9D3E72AC /* Products */,
+				03EFD6407B6640DCAB111277 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		19341F56DF79477C9D3E72AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5C46641283DE4968AB93F122 /* KayuenReader.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		03EFD6407B6640DCAB111277 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				179B9967D6D242B68CBEB91F /* PDFKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		191289C6180F4EF2A88B2C3D /* KayuenReader */ = {
+			isa = PBXGroup;
+			children = (
+				D671F2C6FE104CAF8D83F959 /* KayuenReaderApp.swift */,
+				6556B5B3DF7748CEBD8071AA /* Models */,
+				26BE592FD74E44B3AAED0D90 /* Persistence */,
+				15C37020D72F44EB87026FD0 /* Services */,
+				897A78ECD2E146B6AC83CAED /* ViewModels */,
+				8AB6F21156AB4CCDAAC8BDD8 /* Views */,
+				786F52452ED44D9A83AAE632 /* Assets.xcassets */,
+				2A8C3F9FE40C42E0BC05DABA /* Info.plist */,
+				1BAF058539D943F38D19DD1B /* KayuenReader.entitlements */,
+			);
+			path = KayuenReader;
+			sourceTree = "<group>";
+		};
+		6556B5B3DF7748CEBD8071AA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				545D98E2E7E24B4A981700B2 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		26BE592FD74E44B3AAED0D90 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				318615FD33524F359A8155D5 /* Database.swift */,
+				7F30CA65739F42F98AE971E4 /* Repositories.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		15C37020D72F44EB87026FD0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F32C8E7919134218BE48460B /* BookmarkStore.swift */,
+				7C15351602EB427F91D87577 /* LibraryScanner.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		897A78ECD2E146B6AC83CAED /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1188F4E33EEC4D1A8DEB36A5 /* AppState.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8AB6F21156AB4CCDAAC8BDD8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B8A3F909420741D991291B10 /* ContentView.swift */,
+				071CBB8B2F6C4A799EA29A83 /* LibrarySidebar.swift */,
+				BDE6409EA82B4BD6B06F66DF /* ReaderWorkspace.swift */,
+				9B2BDFDE548349299CC13A9E /* PDFKitView.swift */,
+				6BA44F5D5E914C35A9AD5A36 /* MindMapPane.swift */,
+				67928C619A0643CF894CF001 /* NoteEditorSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4517B4B08D304ECA9202052B /* KayuenReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F01384D3B6AE49AC8D40FDA6 /* Build configuration list for PBXNativeTarget "KayuenReader" */;
+			buildPhases = (
+				72BFE33EC4D940B5BCE78AFB /* Sources */,
+				8EF16170F4274C3C91C072EA /* Frameworks */,
+				E1D95D3D53A340EAAAD7A933 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KayuenReader;
+			productName = KayuenReader;
+			productReference = 5C46641283DE4968AB93F122 /* KayuenReader.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7284BCD548DE4517BD3638EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4517B4B08D304ECA9202052B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 81DB2AF2EAAE485A871F111E /* Build configuration list for PBXProject "KayuenReader" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 75638E225CAC4F01BC559304;
+			productRefGroup = 19341F56DF79477C9D3E72AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4517B4B08D304ECA9202052B /* KayuenReader */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E1D95D3D53A340EAAAD7A933 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				356708D302E646D68A83CA51 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		72BFE33EC4D940B5BCE78AFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C91A5CAD10DF438CA8B27013 /* KayuenReaderApp.swift in Sources */,
+				FADE4BE901934D4FAC68599A /* Models.swift in Sources */,
+				0E944098852F4911A22E05DB /* Database.swift in Sources */,
+				37FF81BC5BDB44CFBC3F3286 /* Repositories.swift in Sources */,
+				06086FB0372746A8A09AFC8B /* BookmarkStore.swift in Sources */,
+				B63908E2900C4CEE83E1EC54 /* LibraryScanner.swift in Sources */,
+				4293C71926B64748AFF35B57 /* AppState.swift in Sources */,
+				6D4A6EA1D6B040E08870ECF2 /* ContentView.swift in Sources */,
+				8BC37B4F431F46A2841FF05D /* LibrarySidebar.swift in Sources */,
+				3CD2FDF9CDED410A9E4379B5 /* ReaderWorkspace.swift in Sources */,
+				9AD047DBEC0F4ACB93B7DD14 /* PDFKitView.swift in Sources */,
+				0B567860D0814ECFA074B087 /* MindMapPane.swift in Sources */,
+				9B83B88F85C04BF1992DE9C4 /* NoteEditorSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D0060C37F5C64775AD6730EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		892B24AF4E2C40D59C026E47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		2F5E02063CF8400085A75C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KayuenReader/KayuenReader.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KayuenReader/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kayuen.KayuenReader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		31A6AAE4A9D74EA3BAEB30DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KayuenReader/KayuenReader.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KayuenReader/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kayuen.KayuenReader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81DB2AF2EAAE485A871F111E /* Build configuration list for PBXProject "KayuenReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0060C37F5C64775AD6730EB /* Debug */,
+				892B24AF4E2C40D59C026E47 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F01384D3B6AE49AC8D40FDA6 /* Build configuration list for PBXNativeTarget "KayuenReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F5E02063CF8400085A75C6D /* Debug */,
+				31A6AAE4A9D74EA3BAEB30DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7284BCD548DE4517BD3638EE /* Project object */;
+}
